@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "records": [
+    {
+      "filePath": "C:/Users/CBE/Desktop/haamza/NeuroGuard_MiniProjet-/BackEnd/careplan-service/src/main/java/com/esprit/microservice/careplanservice/services/CarePlanService.java",
+      "timestamp": 1772159862011,
+      "startOffset": 58,
+      "endOffset": 87,
+      "codeContent": "import feign.FeignException;\n",
+      "aiProbability": 90,
+      "aiTool": "GitHub Copilot",
+      "detectionMethod": "REALTIME_SPEED_ANALYSIS",
+      "lineCount": 2
+    },
+    {
+      "filePath": "C:/Users/CBE/Desktop/haamza/NeuroGuard_MiniProjet-/BackEnd/careplan-service/src/main/java/com/esprit/microservice/careplanservice/feign/UserServiceClient.java",
+      "timestamp": 1772162801178,
+      "startOffset": 356,
+      "endOffset": 545,
+      "codeContent": "@FeignClient(name \u003d \"user-service\", path \u003d \"/api/users\")\npublic interface UserServiceClient {\n    @GetMapping(\"/{id}\")\n    ApiResponse\u003cUserDto\u003e getUserById(@PathVariable(\"id\") String id);\n}",
+      "aiProbability": 90,
+      "aiTool": "GitHub Copilot",
+      "detectionMethod": "REALTIME_SPEED_ANALYSIS",
+      "lineCount": 5
+    },
+    {
+      "filePath": "C:/Users/CBE/Desktop/haamza/NeuroGuard_MiniProjet-/BackEnd/careplan-service/src/main/java/com/esprit/microservice/careplanservice/feign/UserServiceClient.java",
+      "timestamp": 1772162834372,
+      "startOffset": 671,
+      "endOffset": 1346,
+      "codeContent": "package com.esprit.microservice.careplanservice.feign;\n\nimport com.esprit.microservice.careplanservice.dto.ApiResponse;\nimport com.esprit.microservice.careplanservice.dto.UserDto;\nimport org.springframework.cloud.openfeign.FeignClient;\nimport org.springframework.web.bind.annotation.GetMapping;\nimport org.springframework.web.bind.annotation.PathVariable;\n\n@FeignClient(name \u003d \"user-service\", path \u003d \"/api/users\")\npublic interface UserServiceClient {\n\n    @GetMapping(\"/{id}\")\n    ApiResponse\u003cUserDto\u003e getUserById(@PathVariable(\"id\") String id);\n\n    @GetMapping(\"/username/{username}\")\n    ApiResponse\u003cUserDto\u003e getUserByUsername(@PathVariable(\"username\") String username);\n}",
+      "aiProbability": 70,
+      "aiTool": "GitHub Copilot",
+      "detectionMethod": "REALTIME_SPEED_ANALYSIS",
+      "lineCount": 17
+    },
+    {
+      "filePath": "C:/Users/CBE/Desktop/haamza/NeuroGuard_MiniProjet-/BackEnd/careplan-service/src/main/java/com/esprit/microservice/careplanservice/feign/UserServiceClient.java",
+      "timestamp": 1772162846644,
+      "startOffset": 0,
+      "endOffset": 675,
+      "codeContent": "package com.esprit.microservice.careplanservice.feign;\n\nimport com.esprit.microservice.careplanservice.dto.ApiResponse;\nimport com.esprit.microservice.careplanservice.dto.UserDto;\nimport org.springframework.cloud.openfeign.FeignClient;\nimport org.springframework.web.bind.annotation.GetMapping;\nimport org.springframework.web.bind.annotation.PathVariable;\n\n@FeignClient(name \u003d \"user-service\", path \u003d \"/api/users\")\npublic interface UserServiceClient {\n\n    @GetMapping(\"/{id}\")\n    ApiResponse\u003cUserDto\u003e getUserById(@PathVariable(\"id\") String id);\n\n    @GetMapping(\"/username/{username}\")\n    ApiResponse\u003cUserDto\u003e getUserByUsername(@PathVariable(\"username\") String username);\n}",
+      "aiProbability": 70,
+      "aiTool": "GitHub Copilot",
+      "detectionMethod": "REALTIME_SPEED_ANALYSIS",
+      "lineCount": 17
+    }
+  ],
+  "toolStats": {
+    "GitHub Copilot": {
+      "usageCount": 4,
+      "totalLines": 41
+    }
+  }
+}
